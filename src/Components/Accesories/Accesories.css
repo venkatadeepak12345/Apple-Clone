@@ -1,0 +1,82 @@
+/* ===== Container ===== */
+.accesories {
+  width: 100%;
+  padding: 2rem 1rem;
+  background: #f9f9f9;
+  text-align: center;
+}
+
+/* ===== Header ===== */
+.accesories-header h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+  line-height: 1.3;
+}
+
+.accesories-header span {
+  display: block;
+  font-size: 1.25rem;
+  color: #0071e3;
+  margin-bottom: 0.5rem;
+}
+
+/* ===== Products Grid ===== */
+.accesories-products {
+  display: grid;
+  gap: 2rem;
+}
+
+/* ===== Product Card ===== */
+.accesories-product {
+  background: #fff;
+  border-radius: 1rem;
+  padding: 1.5rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  text-align: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.accesories-product:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+.accesories-product img {
+  width: 100%;
+  max-width: 350px;
+  height: auto;
+  border-radius: 0.75rem;
+  margin: 1rem auto;
+  display: block;
+}
+
+.accesories-product h2 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin: 0.75rem 0;
+  line-height: 1.4;
+}
+
+.accesories-product p {
+  font-size: 1rem;
+  color: #555;
+  margin-top: 0.5rem;
+}
+
+/* ===== Responsive Layout ===== */
+@media (min-width: 768px) {
+  .accesories-products {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .accesories-products {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .accesories-header h2 {
+    font-size: 2.5rem;
+  }
+}

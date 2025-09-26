@@ -1,0 +1,98 @@
+/* Iphone17.css */
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Header */
+.Iphone17-new {
+  color: #0071e3;
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+/* Product Info Layout */
+.product-info {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  flex-wrap: wrap; /* allows wrapping for smaller screens */
+}
+
+/* Left Section (Heading + Price) */
+.product-heading {
+  flex: 1;
+  min-width: 280px;
+}
+
+.product-name {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.Iphone-price {
+  font-size: 1rem;
+  color: #555;
+  line-height: 1.5;
+}
+
+/* Right Section (Image) */
+.Iphone-image {
+  flex: 1;
+  min-width: 280px;
+  text-align: center;
+}
+
+.Iphone-image img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+/* ========================= */
+/* RESPONSIVENESS */
+/* ========================= */
+
+/* Tablets */
+@media (max-width: 992px) {
+  .product-info {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .product-heading {
+    margin-bottom: 20px;
+  }
+
+  .product-name {
+    font-size: 1.8rem;
+  }
+
+  .Iphone-price {
+    font-size: 0.95rem;
+  }
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+  .container {
+    padding: 15px;
+  }
+
+  .product-name {
+    font-size: 1.5rem;
+  }
+
+  .Iphone-price {
+    font-size: 0.9rem;
+  }
+
+  .Iphone-image img {
+    width: 100%;
+  }
+}

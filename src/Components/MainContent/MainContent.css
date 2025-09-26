@@ -1,0 +1,66 @@
+/* Container */
+.container {
+  max-width: 1200px;
+  /* width: 100px ; */
+  /* display: flex; */
+
+  /* overflow-x: auto; */
+  margin: 0 auto; /* centers the whole section */
+  padding: 20px;
+  text-align: center;
+  
+}
+
+/* Header */
+.header-subtitle {
+  font-size: 1.8rem;
+  margin-bottom: 2rem;
+}
+.header-subtitle span{
+    background: -webkit-linear-gradient(16deg,#4b90ff,#ff5546);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.header-subtitle ,h1{
+    color: rgba(128, 128, 128, 0.808);
+    
+}
+/* Products Grid */
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); 
+  gap: 20px;
+  justify-items: center; /* centers each product card */
+}
+
+/* Individual Product Card */
+.product {
+  background: #f9f9f9;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  text-align: center;
+  max-width: 300px;
+  width: 100%;
+  transition: transform 0.3s ease;
+}
+
+.product:hover {
+  transform: translateY(-5px);
+}
+
+.product img {
+  max-width: 100%;
+  height: auto;
+  margin-top: 15px;
+  border-radius: 8px;
+}
+
+/* Price styling */
+.product-price {
+  font-weight: bold;
+  margin-top: 10px;
+}
+.price-amount {
+  color: #0071e3; /* Apple-like blue */
+}

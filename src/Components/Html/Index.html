@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apple Store Online - Bootstrap Footer</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .apple-footer {
+            background-color: #f5f5f7;
+            color: #6e6e73;
+            font-size: 0.8rem;
+            line-height: 1.33337;
+            font-weight: 400;
+            letter-spacing: -0.01em;
+            font-family: "SF Pro Text", "SF Pro Icons", "Helvetica Neue", Helvetica, Arial, sans-serif;
+            padding-top: 2rem;
+        }
+        
+        .footer-section-title {
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: #1d1d1f;
+            margin-bottom: 0.8rem;
+        }
+        
+        .footer-links {
+            list-style: none;
+            padding-left: 0;
+            margin-bottom: 1.5rem;
+        }
+        
+        .footer-links li {
+            margin-bottom: 0.5rem;
+        }
+        
+        .footer-links a {
+            color: #424245;
+            text-decoration: none;
+        }
+        
+        .footer-links a:hover {
+            text-decoration: underline;
+            color: #1d1d1f;
+        }
+        
+        .footer-bottom {
+            border-top: 1px solid #d2d2d7;
+            padding: 1rem 0;
+            font-size: 0.75rem;
+        }
+        
+        .footer-bottom-links a {
+            color: #424245;
+            text-decoration: none;
+            margin-right: 1rem;
+        }
+        
+        .footer-bottom-links a:hover {
+            text-decoration: underline;
+            color: #1d1d1f;
+        }
+        
+        .contact-info {
+            margin-top: 1rem;
+        }
+        
+        .contact-info a {
+            color: #0066cc;
+            text-decoration: none;
+        }
+        
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+        
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            .footer-section {
+                margin-bottom: 1.5rem;
+            }
+            
+            .footer-section-title {
+                cursor: pointer;
+                position: relative;
+                padding-right: 1.5rem;
+            }
+            
+            .footer-section-title::after {
+                content: '+';
+                position: absolute;
+                right: 0;
+                top: 0;
+                font-size: 1rem;
+            }
+            
+            .footer-section-title.active::after {
+                content: '-';
+            }
+            
+            .footer-links {
+                display: none;
+            }
+            
+            .footer-links.show {
+                display: block;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- Footer Section -->
+<footer class="apple-footer">
+    <div class="container">
+        <div class="row">
+            <!-- Shop and Learn -->
+            <div class="col-md-3 col-sm-6 footer-section">
+                <h6 class="footer-section-title">Shop and Learn</h6>
+                <ul class="footer-links">
+                    <li><a href="#">Store</a></li>
+                    <li><a href="#">Mac</a></li>
+                    <li><a href="#">iPad</a></li>
+                    <li><a href="#">iPhone</a></li>
+                    <li><a href="#">Watch</a></li>
+                    <li><a href="#">AirPods</a></li>
+                    <li><a href="#">TV & Home</a></li>
+                    <li><a href="#">AirTag</a></li>
+                    <li><a href="#">Accessories</a></li>
+                    <li><a href="#">Gift Cards</a></li>
+                </ul>
+            </div>
+            
+            <!-- Services & Account -->
+            <div class="col-md-3 col-sm-6 footer-section">
+                <h6 class="footer-section-title">Services & Account</h6>
+                <ul class="footer-links">
+                    <li><a href="#">Wallet</a></li>
+                    <li><a href="#">Manage Your Apple Account</a></li>
+                    <li><a href="#">Apple Store Account</a></li>
+                    <li><a href="#">iCloud.com</a></li>
+                </ul>
+                
+                <h6 class="footer-section-title mt-3">Entertainment</h6>
+                <ul class="footer-links">
+                    <li><a href="#">Apple One</a></li>
+                    <li><a href="#">Apple TV+</a></li>
+                    <li><a href="#">Apple Music</a></li>
+                    <li><a href="#">Apple Arcade</a></li>
+                    <li><a href="#">Apple Podcasts</a></li>
+                    <li><a href="#">Apple Books</a></li>
+                    <li><a href="#">App Store</a></li>
+                </ul>
+            </div>
+            
+            <!-- Apple Store -->
+            <div class="col-md-3 col-sm-6 footer-section">
+                <h6 class="footer-section-title">Apple Store</h6>
+                <ul class="footer-links">
+                    <li><a href="#">Find a Store</a></li>
+                    <li><a href="#">Genius Bar</a></li>
+                    <li><a href="#">Today at Apple</a></li>
+                    <li><a href="#">Apple Summer Camp</a></li>
+                    <li><a href="#">Ways to Buy</a></li>
+                    <li><a href="#">Apple Trade In</a></li>
+                    <li><a href="#">Recycling Programme</a></li>
+                    <li><a href="#">Order Status</a></li>
+                    <li><a href="#">Shopping Help</a></li>
+                </ul>
+            </div>
+            
+            <!-- For Business, Education & Healthcare -->
+            <div class="col-md-3 col-sm-6 footer-section">
+                <h6 class="footer-section-title">For Business</h6>
+                <ul class="footer-links">
+                    <li><a href="#">Apple and Business</a></li>
+                </ul>
+                
+                <h6 class="footer-section-title mt-3">For Education</h6>
+                <ul class="footer-links">
+                    <li><a href="#">Apple and Education</a></li>
+                    <li><a href="#">Shop for Education</a></li>
+                    <li><a href="#">Shop for College</a></li>
+                </ul>
+                
+                <h6 class="footer-section-title mt-3">For Healthcare</h6>
+                <ul class="footer-links">
+                    <li><a href="#">Apple in Healthcare</a></li>
+                    <li><a href="#">Health on Apple Watch</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="row">
+            <!-- Apple Values & About Apple -->
+            <div class="col-md-6 footer-section">
+                <h6 class="footer-section-title">Apple Values</h6>
+                <ul class="footer-links">
+                    <li><a href="#">Accessibility</a></li>
+                    <li><a href="#">Environment</a></li>
+                    <li><a href="#">Privacy</a></li>
+                    <li><a href="#">Supply Chain</a></li>
+                </ul>
+            </div>
+            
+            <div class="col-md-6 footer-section">
+                <h6 class="footer-section-title">About Apple</h6>
+                <ul class="footer-links">
+                    <li><a href="#">Newsroom</a></li>
+                    <li><a href="#">Apple Leadership</a></li>
+                    <li><a href="#">Career Opportunities</a></li>
+                    <li><a href="#">Investors</a></li>
+                    <li><a href="#">Ethics & Compliance</a></li>
+                    <li><a href="#">Events</a></li>
+                    <li><a href="#">Contact Apple</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <!-- Contact and Additional Info -->
+        <div class="contact-info">
+            <p>More ways to shop: <a href="#">Find an Apple Store</a> or <a href="#">other retailer</a> near you. Or call 000800 040 1966.</p>
+        </div>
+        
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+            <div class="row">
+                <div class="col-md-6">
+                    <p>Copyright © 2025 Apple Inc. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 footer-bottom-links text-md-end">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Use</a>
+                    <a href="#">Sales Policy</a>
+                    <a href="#">Legal</a>
+                    <a href="#">Site Map</a>
+                    <span>India</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- Bootstrap 5 JS with Popper -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+    // Mobile accordion functionality
+    document.addEventListener('DOMContentLoaded', function() {
+        if (window.innerWidth <= 768) {
+            const sectionTitles = document.querySelectorAll('.footer-section-title');
+            
+            sectionTitles.forEach(title => {
+                title.addEventListener('click', function() {
+                    this.classList.toggle('active');
+                    const links = this.nextElementSibling;
+                    links.classList.toggle('show');
+                });
+            });
+        }
+    });
+</script>
+
+</body>
+</html>
