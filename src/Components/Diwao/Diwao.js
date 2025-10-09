@@ -3,7 +3,7 @@ import React from 'react'
 const Diwao = () => {
   return (
     <div>
-        <h2>Diwailsss</h2>
+        <h2 className='heading'>Diwailsss</h2>
         <p>19Oct-2025</p>
     </div>
   )
