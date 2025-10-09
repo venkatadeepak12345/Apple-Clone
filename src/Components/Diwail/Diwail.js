@@ -9,7 +9,7 @@ const Diwail = () => {
     <div className='diwail'>
         <div className='diwail-header'>
             <h2>
-                The Apple experience. The gift that never stops giving.
+                The Apple experience. The gift that never stops giving of sale.
             </h2>
         </div>
         <div className='containers'>
